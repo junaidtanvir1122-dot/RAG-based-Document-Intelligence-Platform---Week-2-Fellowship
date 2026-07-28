@@ -1,0 +1,9 @@
+streamlit
+openai
+python-dotenv
+pypdf
+langchain-text-splitters
+numpy
+sentence-transformers
+chromadb
+rank_bm25
